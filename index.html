@@ -79,6 +79,10 @@
     const params = new URLSearchParams(window.location.search);
     const ID = (params.get('id') || 'BIO001').toUpperCase().trim();
     const NICHO_CODE = ID.replace(/[0-9]/g, '') || 'BIO';
+    if (params.has('id')) {
+      window.history.replaceState({}, document.title, window.location.pathname);
+    }
+
     let driveUrl = "";
     let hasDrive = false;
 
