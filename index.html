@@ -94,7 +94,7 @@
   </div>
 
   <script>
-    const API_URL = "https://google.com";
+    const API_URL = "https://script.google.com/macros/s/AKfycbzjkECxkBTr-7z67bgbVgsBh1eLtR5q_AwpNhCGL652bBTh8WNZn73AhWXciCh8uzkpvA/exec";
 
     const params = new URLSearchParams(window.location.search);
     const ID = (params.get('id') || 'BIO001').toUpperCase().trim();
@@ -163,7 +163,7 @@
         document.getElementById('appContent').style.display = 'block';
       })
       .catch(err => {
-        document.getElementById('loadingBox').innerHTML = "Erro ao carregar dados. Verifique sua conexão.";
+        document.getElementById('loadingBox').innerHTML = "Erro ao carregar dados. Verifique se o Apps Script foi atualizado para Nova Versão.";
       });
 
     function atualizarBotaoDrive() {
@@ -201,7 +201,7 @@
     }
 
     function acaoDrive() {
-      if (hasDrive && driveUrl) {
+if (hasDrive && driveUrl) {
 window.open(driveUrl, '_blank');
 } else {
 abrirModal(false);
