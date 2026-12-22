@@ -172,7 +172,7 @@
     const API_URL = "https://script.google.com/macros/s/AKfycbzjkECxkBTr-7z67bgbVgsBh1eLtR5q_AwpNhCGL652bBTh8WNZn73AhWXciCh8uzkpvA/exec";
     const params = new URLSearchParams(window.location.search);
     const ID = (params.get('id') || '').toUpperCase().trim();
-    const NICHO_CODE = ID.replace(/[0-9]/g, '') || 'BIO';
+    const NICHO_CODE = ID.replace(/[0-9]/g, '') || '';
     if (params.has('id')) {
       window.history.replaceState({}, document.title, window.location.pathname);
     }
