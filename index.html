@@ -176,7 +176,10 @@
     if (params.has('id')) {
       window.history.replaceState({}, document.title, window.location.pathname);
     }
-
+if (!ID) {
+  document.getElementById('loadingBox').innerHTML = "⚠️ Tag NFC sem código configurado.";
+  throw new Error("Sem ID");
+}
     let driveUrl = "";
     let hasDrive = false;
 
